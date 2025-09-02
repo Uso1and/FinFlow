@@ -1,0 +1,38 @@
+.np{
+    font-size: 30px;
+}
+
+.vb{
+    font-size: 20px;
+}
+
+.pz{
+    font-size: 15px;
+    color: gray;
+}
+
+.login{
+    position: absolute;
+    left: 1850px;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 200px;
+   
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+.inf{
+    position: absolute;
+    left: 625px;
+    top: 100px;
+}
+
